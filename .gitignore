@@ -1,0 +1,11 @@
+# python
+/backend/venv
+/backend/__pycache__
+*.pyc
+.env
+
+# node
+/frontend/dashboard/node_modules
+
+# misc
+.DS_Store
